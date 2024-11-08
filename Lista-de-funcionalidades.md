@@ -17,7 +17,7 @@
 |EP-01|Administrar tags | Crear tag con nombre y descripción | 
 |EP-02|Administrar tags | Crear tag con descripción mayor a 500 caractéres | 
 |EP-03|Administrar miembros | Crear miembro con nombre y correo  | 
-|EP-04|Administrar miembros | Editar el nombre, correo, descripción y label de un miembro  | 
+|EP-04|Administrar miembros | Editar el nombre y correo de un miembro  | 
 |EP-05|Administrar posts | Crear post con titulo, descripción y una imagen | 
 |EP-06|Administrar posts | Eliminar un post y visualizar pantalla de confirmación |
 |EP-07|Registro usuario (Staff) | Registro exitoso de un usuario con rol “Author” | 
