@@ -22,6 +22,6 @@
 |EP-06|Administrar posts | Eliminar un post |
 |EP-07|Registro usuario (Staff) | Registro exitoso de un usuario con rol “Author” | 
 |EP-08|Registro usuario (Staff) | Fallo en el registro por correo electrónico inválido | 
-|EP-09|Administrar páginas | Creación de una nueva página | 
+|EP-09|Administrar páginas | Crear una nueva página | 
 |EP-10|Administrar páginas | Eliminar una página | 
 
