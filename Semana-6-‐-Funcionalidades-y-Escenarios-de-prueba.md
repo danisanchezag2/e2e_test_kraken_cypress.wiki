@@ -1,6 +1,4 @@
-Escenarios de prueba para VRT
-
-## Escenarios de Prueba
+## Escenarios de prueba para VRT
 |Identificador|Funcionalidad       | Escenarios     |
 |-|------------------- |----------------|
 |EP-03|Administrar miembros | Crear miembro con nombre y correo  | 
