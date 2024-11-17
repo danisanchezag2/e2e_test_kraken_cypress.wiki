@@ -1,4 +1,4 @@
-Escenarios de prueba
+Escenarios de prueba para VRT
 
 ## Escenarios de Prueba
 |Identificador|Funcionalidad       | Escenarios     |
