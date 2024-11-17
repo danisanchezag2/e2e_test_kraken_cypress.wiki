@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8">
@@ -46,4 +46,4 @@
     <script src="config.js"></script>
     <script src="index_bundle.js"></script>
   </body>
-</html>`
+</html>
