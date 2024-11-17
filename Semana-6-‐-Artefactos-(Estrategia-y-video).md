@@ -1,4 +1,4 @@
 ## Artefactos de la entrega de la semana 6
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/d_sancheza2_uniandes_edu_co/EeLCGyLyLaRFmyRurVvZkAQB0QD5y61elHUnlgh8wBNCFg?e=Uh4aqY)
 * [Diagrama de Gantt de las actividades de la estrategia](https://uniandes-my.sharepoint.com/:x:/g/personal/d_sancheza2_uniandes_edu_co/EbF6Kzc3R2hAiVj1GxU4FIsB0T-ZMwQuKq_VvFD8sYJh5Q?e=wnRRib)
-* Video sobre el proceso de VRT
+* [Video sobre el proceso de VRT](https://uniandes-my.sharepoint.com/:v:/g/personal/o_torress_uniandes_edu_co/Ed6Dwj_sg4dNovfTvI1-yjQB0yukP6W04jUiGvF1DhRvxA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JoJQRz)
