@@ -1,0 +1,1 @@
+[Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/d_sancheza2_uniandes_edu_co/EWTWbWaJ4ohKu3fdcUEG1FYBR9E-DNOCX0mkQq582HQ9eA?e=DHRFra)
